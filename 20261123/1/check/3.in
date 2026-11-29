@@ -1,0 +1,12 @@
+@objcount
+class A:
+    pass
+
+@objcount
+class B:
+    pass
+
+items = [A(), A(), B()]
+print(A.counter, B.counter)
+items.clear()
+print(A.counter, B.counter)

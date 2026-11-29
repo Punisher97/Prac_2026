@@ -1,0 +1,9 @@
+v = Vowel()
+v.full = True
+print(v.full)
+for letter in "aeiouy":
+    setattr(v, letter, None)
+v.full = False
+print(v.full)
+del v.y
+print(v.full)

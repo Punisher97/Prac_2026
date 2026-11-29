@@ -1,0 +1,14 @@
+@objcount
+class Item:
+    def __init__(self, value):
+        self.value = value
+
+    def __del__(self):
+        print("removed", self.value)
+
+item = Item(7)
+alias = item
+del item
+print(Item.counter, alias.value)
+del alias
+print(Item.counter)

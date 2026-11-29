@@ -1,0 +1,14 @@
+class Both:
+    real = 8
+
+    def __len__(self):
+        return 99
+
+class Box:
+    n = Num()
+
+box = Box()
+box.n = Both()
+print(box.n)
+box.n = ()
+print(box.n)

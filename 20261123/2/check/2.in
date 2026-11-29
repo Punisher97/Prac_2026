@@ -1,0 +1,8 @@
+class Pair:
+    left = Num()
+    right = Num()
+
+p = Pair()
+p.left = [1, 2, 3]
+p.right = -2.5
+print(p.left, p.right, Pair().left)

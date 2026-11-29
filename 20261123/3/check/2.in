@@ -1,0 +1,11 @@
+v = Vowel()
+print(v.answer)
+for obj, name, write in [(v, "answer", True), (v, "e", False),
+                         (v, "z", False), (v, "z", True)]:
+    try:
+        if write:
+            setattr(obj, name, 1)
+        else:
+            getattr(obj, name)
+    except AttributeError:
+        print(name, "AttributeError")
