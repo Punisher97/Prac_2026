@@ -1,0 +1,5 @@
+class A(metaclass=dump):
+    def show(self, text, loud=False):
+        return text.upper() if loud else text
+
+print(A().show("yes", loud=True))

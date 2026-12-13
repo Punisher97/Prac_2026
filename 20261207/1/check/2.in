@@ -1,0 +1,5 @@
+class A(metaclass=dump):
+    def hello(self):
+        return "hi"
+
+print(A().hello())

@@ -1,0 +1,7 @@
+store 2 x
+ifgt x y next
+out y
+next: div x y z
+out z
+stop
+out x
